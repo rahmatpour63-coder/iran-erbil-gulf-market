@@ -1,0 +1,15 @@
+name = "iran-erbil-gulf-market"
+main = "worker.js"
+compatibility_date = "2024-11-20"
+account_id = "d212c9fd9642d65435c7bfcd84c3c5ce"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pirancenter-db"
+database_id = "66e6bd30-1c50-4419-9da9-cd4681261f3c"
+
+[ai]
+binding = "AI"
+
+[triggers]
+crons = ["0 6 * * *"]
